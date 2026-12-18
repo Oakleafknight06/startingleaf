@@ -124,7 +124,7 @@ jobs:
           fi
 
       - name: Build image
-        uses: blue-build/github-action@fb86c457fd3d0e13d5e9c1875c6305cf28b09234 # v1.14.0
+        uses: blue-build/github-action@141f3f31c0f717d697be0bde0ae1660400ffd8e7 # v1.14.2
         env:
           KERNEL_PRIVKEY: ${{ secrets.KERNEL_PRIVKEY }}
         with:
