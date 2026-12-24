@@ -4,7 +4,7 @@ name: sericea-startingleaf
 description: Custom operating system image based on Secureblue and Fedora Atomic Desktops, built with BlueBuild. 
 # the base image to build on top of (FROM) and the version tag to use
 base-image: quay.io/fedora-remix-atomic-desktops-preview/sway
-image-version: latest
+image-version: 45
 
 # module configuration, executed in order
 # you can include multiple instances of the same module
