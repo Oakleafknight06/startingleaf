@@ -11,3 +11,7 @@ image-version: 45
 modules:
     - from-file: all-common.yml
     - from-file: vanilla-common.yml
+    type: dnf
+    install:
+      packages:
+        - breeze-cursor-theme
