@@ -10,3 +10,4 @@ image-version: 45
 # you can include multiple instances of the same module
 modules:
     - from-file: all-common.yml
+    - from-file: vanilla-common.yml

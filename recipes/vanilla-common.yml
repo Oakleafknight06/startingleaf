@@ -1,0 +1,93 @@
+# Common to images based on upstream Fedora
+
+modules:
+  - type: dnf
+    repos:
+      files:
+        - https://repo.secureblue.dev/secureblue.repo
+      copr:
+        - secureblue/packages
+    install:
+      install-weak-deps: false
+      packages:
+        # - hardened_malloc
+        # - no_rlimit_as
+        - openssl
+        - 7zip-standalone-all
+        - 7zip
+        - distrobox
+        - toolbox
+        - podman
+        - wireguard-tools
+        - rsync
+        - vim # todo: replace with vim-classic
+        - usbguard-notifier
+        - usbguard
+        # - wl-clipboard # todo: find out why this is needed
+        - run0edit
+        - homebrew
+        - brew-proxy
+        - brew-proxy-selinx
+        - trivalent
+        # - trivalent-selinux ?If dependency or not
+    remove:
+      packages:
+        # Remove uncommon or obsolete NetworkManager plugins
+        - NetworkManager-fortisslvpn
+        - NetworkManager-iodine
+        - NetworkManager-l2tp
+        - NetworkManager-libreswan
+        - NetworkManager-pptp
+        - NetworkManager-ssh
+        - NetworkManager-ssh-selinux
+        - NetworkManager-sstp
+        - NetworkManager-strongswan
+        - NetworkManager-vpnc
+
+  ## Proprietary codecs etc
+  - type: dnf
+    install:
+      install-weak-deps: false
+      packages:
+        - repo: fedora-multimedia
+          packages:
+            - pipewire-libs-extra
+
+  - type: dnf
+    replace:
+      - from-repo: fedora-multimedia
+        skip-unavailable: true
+        packages:
+          - libva
+          - libva-intel-media-driver
+          - mesa-dri-drivers
+          - mesa-filesystem
+          - mesa-libEGL
+          - mesa-libGL
+          - mesa-libgbm
+          - mesa-va-drivers
+          - mesa-vulkan-drivers
+
+  - type: dnf
+    replace:
+      - from-repo: fedora-multimedia
+        skip-unavailable: true
+        packages:
+          - old: ffmpeg-free
+            new: ffmpeg
+          - old: libavcodec-free
+            new: libavcodec
+          - old: libavdevice-free
+            new: libavdevice
+          - old: libavfilter-free
+            new: libavfilter
+          - old: libavformat-free
+            new: libavformat
+          - old: libavutil-free
+            new: libavutil
+          - old: libpostproc-free
+            new: libpostproc
+          - old: libswresample-free
+            new: libswresample
+          - old: libswscale-free
+            new: libswscale
