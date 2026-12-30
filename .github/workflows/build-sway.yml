@@ -6,13 +6,13 @@ name: build-sway
 
 permissions: {}
 
-on:
-  schedule:
-    - cron:
-        "00 08 * * *"
-  push:
-    paths-ignore: 
-      - "**.md"
+#on:
+#  schedule:
+#    - cron:
+#        "00 08 * * *"
+#  push:
+#    paths-ignore: 
+#      - "**.md"
 
   workflow_dispatch:
 

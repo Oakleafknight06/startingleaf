@@ -10,9 +10,9 @@ on:
   schedule:
     - cron:
         "00 08 * * *"
-  push:
-    paths-ignore: 
-      - "**.md"
+#  push:
+#    paths-ignore: 
+#      - "**.md"
 
   workflow_dispatch:
 
