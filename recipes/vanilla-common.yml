@@ -14,12 +14,12 @@ modules:
         # - no_rlimit_as
         - openssl
         - 7zip-standalone-all
-        - 7zip
+        # - 7zip
         - distrobox
         - toolbox
-        - podman
-        - wireguard-tools
-        - rsync
+        # - podman
+        # - wireguard-tools
+        # - rsync
         - vim # todo: replace with vim-classic
         - usbguard-notifier
         - usbguard
@@ -27,7 +27,7 @@ modules:
         - run0edit
         - homebrew
         - brew-proxy
-        - brew-proxy-selinx
+        - brew-proxy-selinux
         - trivalent
         # - trivalent-selinux ?If dependency or not
     remove:
